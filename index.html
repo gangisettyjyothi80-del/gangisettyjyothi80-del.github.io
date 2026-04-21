@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyothirmai Gangisetty - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+        }
+        .section-title {
+            position: relative;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: #667eea;
+        }
+        .skill-bar {
+            height: 10px;
+            background: #e9ecef;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 2s ease-in-out;
+        }
+        .navbar-brand img {
+            height: 40px;
+        }
+        .card {
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-person-circle me-2"></i>Jyothirmai
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">GANGISETTY VENKATA NAGA PUSHPA JYOTHIRMAI</h1>
+                    <p class="lead mb-4">Motivated Computer Science undergraduate with strong foundation in object-oriented programming, problem solving, and basic web development [file:1].</p>
+                    <a href="#contact" class="btn btn-light btn-lg px-5 py-3">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">About Me</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p>Hands-on academic experience in software design and algorithmic thinking, with an interest in building logical and scalable solutions. Passionate about leveraging technology to solve real-world problems [file:1].</p>
+                    <p>Strong problem-solving abilities and eager to contribute to innovative projects in software development.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <i class="bi bi-telephone-fill text-primary fs-3"></i>
+                            <div><strong>Mobile</strong><br>8121842622</div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <i class="bi bi-envelope-fill text-primary fs-3"></i>
+                            <div><strong>Email</strong><br>vu.241fa04b44@gmail.com</div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <i class="bi bi-mortarboard-fill text-primary fs-3"></i>
+                            <div><strong>Reg No</strong><br>241FA04B44</div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary fs-3"></i>
+                            <div><strong>Location</strong><br>Thenali, Andhra Pradesh</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Technical Skills</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h5>Languages</h5>
+                    <div>Java, C, C++, Python, SQL</div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <h5>Concepts</h5>
+                    <div>Object-Oriented Programming, Problem Solving, Design Patterns</div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <h5>Web Technologies</h5>
+                    <div>HTML5, CSS3</div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <h5>Soft Skills</h5>
+                    <div>Critical Thinking, Problem Solving, Collaboration, Communication</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Education</h2>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="table-responsive">
+                        <table class="table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Degree</th>
+                                    <th>Specialization</th>
+                                    <th>Institute</th>
+                                    <th>Year</th>
+                                    <th>GPA</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>B.Tech</td>
+                                    <td>Computer Science Engineering</td>
+                                    <td>Vignan University</td>
+                                    <td>2024-Present</td>
+                                    <td>7.5</td>
+                                </tr>
+                                <tr>
+                                    <td>INTER MPC</td>
+                                    <td>-</td>
+                                    <td>NRI JUNIOR College</td>
+                                    <td>2024</td>
+                                    <td>92</td>
+                                </tr>
+                                <tr>
+                                    <td>SSC</td>
+                                    <td>-</td>
+                                    <td>NRI EM school</td>
+                                    <td>2022</td>
+                                    <td>8.5</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Projects</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Smart Traffic Control System</h5>
+                            <p class="card-text">Designed basic traffic management logic to optimize signal flow. Applied problem-solving techniques to simulate congestion control scenarios [file:1].</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center">
+                        <p class="lead">Ready to discuss opportunities and projects!</p>
+                        <div class="mb-3">
+                            <i class="bi bi-telephone-fill fs-1 text-primary mx-2"></i>
+                            <i class="bi bi-envelope-fill fs-1 text-primary mx-2"></i>
+                            <i class="bi bi-linkedin fs-1 text-primary mx-2"></i>
+                        </div>
+                        <p><strong>Email:</strong> vu.241fa04b44@gmail.com | <strong>Phone:</strong> 8121842622</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <p>&copy; 2026 Jyothirmai Gangisetty. Made with ❤️ using HTML, CSS, Bootstrap & JS.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-sm');
+            } else {
+                navbar.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
